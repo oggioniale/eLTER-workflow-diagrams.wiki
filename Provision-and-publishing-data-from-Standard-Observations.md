@@ -15,13 +15,4 @@ EPIC | EPIC 1 Ingest and upload data objectsEPIC 2.1 Creation of metadata on dat
 ### Workflow
 ![CDN generic SO data workflow](https://github.com/oggioniale/eLTER-workflow-diagrams/blob/main/images/CDN_generic_SO_data_workflow.drawio.svg)
 
-<a href="https://app.diagrams.net/?src=github#HeLTER-RI%2FeLTER-workflow-diagrams%2Fmain%2FCDN_generic_SO_data_workflow.drawio.xml" target="_blank">Edit</a> | <a href="https://github.com/oggioniale/eLTER-workflow-diagrams/blob/main/images/CDN_generic_SO_data_workflow.drawio.svg" target="_blank">Download as SVG</a>
-
-### Tips for contributing to workflow
-View the diagram as an image: https://raw.githubusercontent.com/wiki/jgraph/draw.io/images/schema.png
-
-View the diagram in fullscreen: https://app.diagrams.net/?lightbox=1#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2Fjgraph%2Fdraw.io%2Fimages%2Fschema.png
-
-Use the diagram as a template: https://app.diagrams.net/?#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2Fjgraph%2Fdraw.io%2Fimages%2Fschema.png
-
-Edit the diagram: https://app.diagrams.net/#Hjgraph%2Fdrawio-diagrams%2Fmaster%2Fdiagrams%2Fschema.xml (normal repository entry used, login required)
+<a href="https://app.diagrams.net/?src=github#HeLTER-RI%2FeLTER-workflow-diagrams%2Fmain%2FCDN_generic_SO_data_workflow.drawio.xml" target="_blank">Edit</a> | <a href="https://github.com/eLTER-RI/eLTER-workflow-diagrams/blob/main/images/CDN_generic_SO_data_workflow.drawio.svg" target="_blank">Download as SVG</a>
